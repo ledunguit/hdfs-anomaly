@@ -1,0 +1,3 @@
+[submodule "external/logparser"]
+	path = external/logparser
+	url = https://github.com/logpai/logparser.git
